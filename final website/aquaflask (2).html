@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AquaFlask – Choose Original. Choose AquaFlask.</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="#" class="nav-logo">Aqua<span>Flask</span></a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#products">Shop</a></li>
+    <li><a href="#why">Why AquaFlask</a></li>
+    <li><a href="#reviews">Reviews</a></li>
+    <li><a href="https://aquaflask.com" target="_blank" class="nav-cta">Official Site</a></li>
+  </ul>
+  <div class="hamburger" id="hamburger" onclick="toggleNav()">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- INTRO VIDEO -->
+<section class="intro-video" id="introVideo">
+  <video class="fullscreen-video" src="The All-New AquaFlask Bottle - AquaFlask (720p, h264).mp4" autoplay muted loop playsinline></video>
+  <div class="video-overlay"></div>
+  <div class="intro-content">
+    <div class="intro-copy">
+        <span class="intro-label">NEW 2026 COLLECTION</span>
+        <h2>Choose original hydration with AquaFlask.</h2>
+        <p>Premium insulated bottles built for cold, hot, and every adventure. Shop the official AquaFlask collection now.</p>
+      </div>
+    <div class="intro-actions">
+      <a href="#products" class="btn-primary">Shop the Collection</a>
+      <a href="#why" class="btn-outline">Why AquaFlask</a>
+    </div>
+    <a href="#products" class="skip-intro">Skip Intro</a>
+  </div>
+</section>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-content">
+    <div class="hero-badge">
+      <svg viewBox="0 0 24 24" fill="currentColor" width="14" height="14"><circle cx="12" cy="12" r="10"/></svg>
+      NEW 2026 COLLECTION
+    </div>
+    <h1 class="hero-title">
+      Choose<br><span class="highlight">Original.</span><br>Choose<br>AquaFlask.
+    </h1>
+    <p class="hero-desc">
+      Double-wall vacuum insulation with ThermoGuard Technology. Keeps drinks cold for 24 hours, hot for 8. Built for every adventure.
+    </p>
+    <div class="hero-btns">
+      <a href="#products" class="btn-primary">Shop Now →</a>
+      <a href="#why" class="btn-outline">Learn More</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat-item">
+        <div class="stat-num">24H</div>
+        <div class="stat-label">Cold Retention</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num">8H</div>
+        <div class="stat-label">Hot Retention</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num">100%</div>
+        <div class="stat-label">BPA Free</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES STRIP -->
+<div class="features-strip">
+  <div class="feature-pill">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+    ThermoGuard Technology
+  </div>
+  <div class="feature-pill">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/></svg>
+    Food-Grade Stainless Steel
+  </div>
+  <div class="feature-pill">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+    1 Year Limited Warranty
+  </div>
+  <div class="feature-pill">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+    Free Shipping on ₱1,500+
+  </div>
+</div>
+
+<!-- PRODUCTS -->
+<section class="products-section" id="products">
+  <div class="section-header">
+    <div class="section-tag">Our Products</div>
+    <h2 class="section-title">Shop the <span>Collection</span></h2>
+    <p class="section-sub">Real AquaFlask products with real prices. Click "Buy Now" to go directly to the official product page.</p>
+  </div>
+  <div class="filter-bar">
+    <button class="filter-btn active" onclick="filterProducts('all', this)">All</button>
+    <button class="filter-btn" onclick="filterProducts('regular', this)">Regular Flask</button>
+    <button class="filter-btn" onclick="filterProducts('stellar', this)">Stellar</button>
+    <button class="filter-btn" onclick="filterProducts('mug', this)">Mugs</button>
+  </div>
+  <div class="products-grid" id="productsGrid"></div>
+</section>
+
+<!-- WHY AQUAFLASK -->
+<section class="why-section" id="why">
+  <div class="why-grid">
+    <div class="why-visual">
+      <img src="The All New Aquaflask Bottle (18oz).png" alt="AquaFlask 18oz Product">
+    </div>
+    <div>
+      <div class="section-header" style="text-align:left; margin-bottom:2.5rem;">
+        <div class="section-tag" style="background:rgba(14,165,233,0.2);color:var(--sky);">Why Us</div>
+        <h2 class="section-title" style="color:var(--white);">Built For<br><span>Every Adventure</span></h2>
+      </div>
+      <div class="why-features">
+        <div class="why-item">
+          <div class="why-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 9V5a3 3 0 00-3-3l-4 9v11h11.28a2 2 0 002-1.7l1.38-9a2 2 0 00-2-2.3H14z"/></svg>
+          </div>
+          <div>
+            <h3>Double-Wall Vacuum Insulation</h3>
+            <p>ThermoGuard Technology creates a sealed vacuum between two walls of stainless steel, eliminating heat transfer and keeping your drink at the perfect temperature.</p>
+          </div>
+        </div>
+        <div class="why-item">
+          <div class="why-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <div>
+            <h3>Food-Grade Materials</h3>
+            <p>18/8 food-grade stainless steel interior — 100% BPA free, non-toxic, and safe for daily use. No plastic aftertaste, ever.</p>
+          </div>
+        </div>
+        <div class="why-item">
+          <div class="why-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          </div>
+          <div>
+            <h3>All-Day Performance</h3>
+            <p>Cold for 24 hours. Hot for 8 hours. Ice stays solid for up to 48 hours. One flask, every occasion — office, gym, outdoors, travel.</p>
+          </div>
+        </div>
+        <div class="why-item">
+          <div class="why-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+          </div>
+          <div>
+            <h3>Hundreds of Colors & Sizes</h3>
+            <p>From 18oz to 64oz, in classic solids, gradient Stellar collections, and limited-edition Dream colorways. Find your perfect match.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials" id="reviews">
+  <div class="section-header">
+    <div class="section-tag">Reviews</div>
+    <h2 class="section-title">What People <span>Say</span></h2>
+    <p class="section-sub">Thousands of happy customers across the Philippines and beyond.</p>
+  </div>
+  <div class="testimonials-grid">
+    <div class="testimonial-card">
+      <div class="stars">★★★★★</div>
+      <p class="testimonial-text">"I've had my AquaFlask for 2 years and it still looks brand new. Ice lasts the entire day even in the Manila heat. Worth every peso!"</p>
+      <div class="testimonial-author">
+        <div class="author-avatar">M</div>
+        <div><div class="author-name">Maria Santos</div><div class="author-loc">Manila, Philippines</div></div>
+      </div>
+    </div>
+    <div class="testimonial-card">
+      <div class="stars">★★★★★</div>
+      <p class="testimonial-text">"The 40oz is perfect for my gym sessions. I fill it in the morning and it's still cold when I train at night. The powder coat finish is also gorgeous."</p>
+      <div class="testimonial-author">
+        <div class="author-avatar">K</div>
+        <div><div class="author-name">Karl Reyes</div><div class="author-loc">Cebu, Philippines</div></div>
+      </div>
+    </div>
+    <div class="testimonial-card">
+      <div class="stars">★★★★★</div>
+      <p class="testimonial-text">"Bought the Dream Collection as a gift and my friend absolutely loved it. The color is stunning in person and the quality is top-notch. Highly recommend!"</p>
+      <div class="testimonial-author">
+        <div class="author-avatar">J</div>
+        <div><div class="author-name">Jana Cruz</div><div class="author-loc">Davao, Philippines</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA BANNER -->
+<section class="cta-banner">
+  <h2>Ready to Stay Hydrated?</h2>
+  <p>Join thousands of AquaFlask fans across the Philippines and beyond. Shop the full collection on the official site.</p>
+  <a href="https://aquaflask.com/all-flasks/" target="_blank" class="btn-white">Shop Full Collection →</a>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">Aqua<span>Flask</span></div>
+  <ul class="footer-links">
+    <li><a href="https://aquaflask.com" target="_blank">Official Website</a></li>
+    <li><a href="https://aquaflask.com/all-flasks/" target="_blank">All Flasks</a></li>
+    <li><a href="#products">Products</a></li>
+    <li><a href="#why">About</a></li>
+    <li><a href="#reviews">Reviews</a></li>
+  </ul>
+  <p>© 2026 AquaFlask – All Rights Reserved. This is a student project website for educational/defense purposes.</p>
+</footer>
+
+<!-- BUY MODAL -->
+<div class="modal-overlay" id="modalOverlay" onclick="closeModalOutside(event)">
+  <div class="modal" id="productModal">
+    <div class="modal-header">
+      <div>
+        <div class="modal-product-name" id="modalName">Product Name</div>
+        <div class="modal-price" id="modalPrice">₱0.00</div>
+      </div>
+      <button class="modal-close" onclick="closeModal()">✕</button>
+    </div>
+    <div class="modal-body">
+      <div class="modal-section-title">Select Color</div>
+      <div class="color-swatches" id="modalSwatches"></div>
+      <div class="modal-section-title">Quantity</div>
+      <div class="qty-row">
+        <button class="qty-btn" onclick="changeQty(-1)">−</button>
+        <div class="qty-display" id="qtyDisplay">1</div>
+        <button class="qty-btn" onclick="changeQty(1)">+</button>
+      </div>
+      <div class="modal-ctas">
+        <a id="modalBuyBtn" href="#" target="_blank" class="btn-buy-now">
+          🛍 Buy Now on AquaFlask.com
+        </a>
+        <a id="modalViewBtn" href="#" target="_blank" class="btn-view-product">
+          View Full Product Page
+        </a>
+      </div>
+      <div class="modal-perks">
+        <div class="perk">✅ 1-Year Warranty</div>
+        <div class="perk">✅ 100% BPA Free</div>
+        <div class="perk">✅ Secure Checkout</div>
+        <div class="perk">✅ Official Store</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
